@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "name": "untitled-tutorial",
+  "kind": "tutorial",
+  "mode": "parent-only",
+  "childManaged": false,
+  "keyType": "bundle-name",
+  "urlTemplate": "https://untitled-world.github.io/untitled-tutorial/{path}",
+  "deliveryBaseUrl": "https://untitled-world.github.io/untitled-tutorial/",
+  "status": "ready"
+}
