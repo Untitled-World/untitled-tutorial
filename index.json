@@ -3,10 +3,10 @@
   "name": "untitled-tutorial",
   "kind": "tutorial",
   "assetVersion": "7.1.0.95",
-  "updatedAt": "2026-11-28T12:46:44.000537+00:00",
+  "updatedAt": "2026-12-07T15:38:04.182793+00:00",
   "bundleCount": 61,
-  "fileCount": 205,
-  "totalBytes": 121489813,
+  "fileCount": 200,
+  "totalBytes": 84754005,
   "files": [
     {
       "path": "balloon/balloon_tutorial_home_mission.png",
@@ -41,26 +41,10 @@
       "height": 180
     },
     {
-      "path": "movie/live_tutorial01/live_tutorial01.usm",
-      "bundleName": "tutorial/movie/live_tutorial01",
-      "sha256": "965d883caa4fa997cdc7312a99d1982d4d912f578566ae93b65baf645ebb1273",
-      "size": 5521344,
-      "width": null,
-      "height": null
-    },
-    {
       "path": "movie/live_tutorial01/live_tutorial01.mp4",
       "bundleName": "tutorial/movie/live_tutorial01",
       "sha256": "7dfcfcd5a612d3021ea543cc800e70f88246ae22348e6e341f3d5611365ff978",
       "size": 2031589,
-      "width": null,
-      "height": null
-    },
-    {
-      "path": "movie/live_tutorial02/live_tutorial02.usm",
-      "bundleName": "tutorial/movie/live_tutorial02",
-      "sha256": "f86e97ef7502f9a78250f8d6ee81f02c509d6ccbeb4925c0555d65c3fa285a1f",
-      "size": 8757088,
       "width": null,
       "height": null
     },
@@ -73,14 +57,6 @@
       "height": null
     },
     {
-      "path": "movie/live_tutorial03/live_tutorial03.usm",
-      "bundleName": "tutorial/movie/live_tutorial03",
-      "sha256": "822526a11e1f8af2ca761335a47b1544e01cde113f60f631f6b963fc36c6359c",
-      "size": 3835648,
-      "width": null,
-      "height": null
-    },
-    {
       "path": "movie/live_tutorial03/live_tutorial03.mp4",
       "bundleName": "tutorial/movie/live_tutorial03",
       "sha256": "913f5839c6c571422e27d93e46e0d798fb4acded0c4ed316451c2c55d25f6dc0",
@@ -89,26 +65,10 @@
       "height": null
     },
     {
-      "path": "movie/live_tutorial04/live_tutorial04.usm",
-      "bundleName": "tutorial/movie/live_tutorial04",
-      "sha256": "f79bd4a5f59bc540d7122169962c339d8bef5459c5b16846fc9f92eb59947ab0",
-      "size": 7243552,
-      "width": null,
-      "height": null
-    },
-    {
       "path": "movie/live_tutorial04/live_tutorial04.mp4",
       "bundleName": "tutorial/movie/live_tutorial04",
       "sha256": "fb4bcebb91e6a4cf7672fe845902e5eaf7b103e66c0906c995b0df09ea253d78",
       "size": 2866685,
-      "width": null,
-      "height": null
-    },
-    {
-      "path": "movie/live_tutorial05/live_tutorial05.usm",
-      "bundleName": "tutorial/movie/live_tutorial05",
-      "sha256": "42b9f5334b52d31c63db226533d16b4a886a4d191ab622f7b5e4bac07f48cec5",
-      "size": 11378176,
       "width": null,
       "height": null
     },
